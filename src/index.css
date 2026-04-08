@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f0f0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spiral-ring {
+  width: 8px;
+  height: 20px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.note-line {
+  border-bottom: 1px solid #e0e0e0;
+  height: 24px;
+}
+
+.calendar-day {
+  transition: all 0.2s ease;
+}
+
+.calendar-day:hover:not(.disabled) {
+  background: #f5f5f5;
+}
+
+.range-start {
+  background: #1e88e5 !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.range-end {
+  background: #1e88e5 !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.range-between {
+  background: #e3f2fd !important;
+  color: #1e88e5;
+}
+
+.weekend-header {
+  color: #1e88e5;
+}
+
+.weekend-day {
+  color: #1e88e5;
+}
+
+.other-month {
+  color: #ccc;
+}
+
+.today {
+  border: 2px solid #1e88e5;
+  border-radius: 50%;
+}
